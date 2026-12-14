@@ -1,502 +1,549 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <meta name="generator" content="pandoc">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Resume of Motaleb Hossain</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Motaleb Hossain — Senior Software Engineer & Senior Laravel Developer specializing in FinTech, payment gateway integrations, financial reconciliation, BI reporting, API development, and AI-powered SaaS.">
+    <title>Motaleb Hossain — Senior Software Engineer | Laravel &amp; FinTech</title>
     <style>
-        code {
-            white-space: pre-wrap;
+        :root {
+            --bg-page: #f8fafc;
+            --bg-surface: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-muted: #64748b;
+            --accent: #1e40af;
+            --border: #e2e8f0;
         }
 
-        span.smallcaps {
-            font-variant: small-caps;
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
         }
 
-        span.underline {
+        body {
+            margin: 0;
+            padding: 28px 16px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-size: 14.5px;
+            line-height: 1.55;
+            color: var(--text-primary);
+            background-color: var(--bg-page);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .cv-container {
+            max-width: 860px;
+            margin: 0 auto;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 44px 48px;
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
             text-decoration: underline;
         }
 
-        div.column {
-            display: inline-block;
-            vertical-align: top;
-            width: 50%;
+        /* Header */
+        .cv-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--text-primary);
         }
 
-        div.hanging-indent {
-            margin-left: 1.5em;
-            text-indent: -1.5em;
+        .header-main {
+            flex: 1;
         }
-
-        ul.task-list {
-            list-style: none;
-        }
-    </style>
-    <!--[if lt IE 9]>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
-    <![endif]-->
-    <style type="text/css">
-        /* Whole document */
-
-        body {
-            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-            max-width: 800px;
-            margin: auto;
-            background: #FFFFFF;
-            padding: 10px 10px 10px 10px;
-        }
-
-        /* Title of the resume */
 
         h1 {
-            font-size: 55px;
-            color: #000000;
-            text-align: center;
-            margin-bottom: 8px;
-            margin-top: 0px;
+            margin: 0 0 4px;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.15;
+            color: var(--text-primary);
         }
 
+        .headline {
+            margin: 0 0 12px;
+            font-size: 15.5px;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .contact-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 16px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            font-size: 13.5px;
+            color: var(--text-secondary);
+        }
+
+        .contact-list a {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .contact-list a:hover {
+            color: var(--accent);
+        }
+
+        .profile-photo {
+            width: 88px;
+            height: 88px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 1px solid var(--border);
+            flex-shrink: 0;
+        }
+
+        /* Sections */
+        section {
+            margin-top: 24px;
+        }
 
         h2 {
-            /* This is called "sectioncolor" in the ConTeXt stylesheet. */
-            color: #141414;
-        }
-
-        /* There is a bar just before each category */
-
-        h2:before {
-            content: "";
-            display: inline-block;
-            margin-right: 1%;
-            width: 16%;
-            height: 10px;
-            /* This is called "rulecolor" in the ConTeXt stylesheet. */
-            background-color: rgb(68, 68, 68);
-        }
-
-
-        dt {
-            float: left;
-            clear: left;
-            width: 17%;
-            font-weight: bold;
-        }
-
-        dd {
-            margin-left: 17%;
-            margin-bottom: 7px;
+            margin: 0 0 12px;
+            padding-bottom: 5px;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+            border-bottom: 1.5px solid var(--border);
         }
 
         p {
-            margin-top: 0;
-            margin-bottom: 7px;
+            margin: 0 0 10px;
+            color: var(--text-secondary);
         }
 
-        /* Wider label column in Skills so single-line rows do not overlap */
-
-        h2#skills + dl dt {
-            width: 23%;
+        .summary-text {
+            margin: 0;
+            color: var(--text-secondary);
         }
 
-        h2#skills + dl dd {
-            margin-left: 23%;
+        /* Skills */
+        .skills-list {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
         }
 
-        /* Blockquotes */
-
-        blockquote {
-            text-align: center
+        .skill-row {
+            display: grid;
+            grid-template-columns: 185px 1fr;
+            gap: 12px;
+            align-items: baseline;
         }
 
-        /* Links */
-
-        a {
-            color: #161616;
+        .skill-label {
+            font-weight: 600;
+            font-size: 13.5px;
+            color: var(--text-primary);
         }
 
-        a:hover,
-        a:active {
-            background-color: #707070;
-            color: #FFFFFF;
-            text-decoration: none;
-            text-shadow: 1px 1px 1px #333;
+        .skill-items {
+            font-size: 14px;
+            color: var(--text-secondary);
         }
 
-        /* Horizontal separators */
-
-        hr {
-            color: #A6A6A6;
+        /* Experience & Education Entries */
+        .entry {
+            margin-bottom: 18px;
+            break-inside: avoid;
         }
 
-        table {
-            width: 100%;
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 4px 16px;
+            margin-bottom: 6px;
+        }
+
+        .entry-title {
+            margin: 0;
+            font-size: 15.5px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .entry-org {
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        .entry-meta {
+            font-size: 13.5px;
+            font-weight: 500;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        .bullets {
+            margin: 0;
+            padding-left: 18px;
+            color: var(--text-secondary);
+        }
+
+        .bullets li {
+            margin-bottom: 5px;
+        }
+
+        .bullets li:last-child {
+            margin-bottom: 0;
+        }
+
+        .bullets strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        /* Projects */
+        .projects-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .project-item {
+            padding-left: 12px;
+            border-left: 2.5px solid var(--border);
+            break-inside: avoid;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 4px 12px;
+            margin-bottom: 3px;
+        }
+
+        .project-title {
+            margin: 0;
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .project-desc {
+            margin: 0 0 4px;
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        .project-stack {
+            margin: 0;
+            font-size: 12.5px;
+            color: var(--text-muted);
+        }
+
+        .project-stack strong {
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+
+        /* Education & Languages */
+        .edu-detail {
+            margin: 2px 0 0;
+            font-size: 13.5px;
+            color: var(--text-muted);
+        }
+
+        .languages-text {
+            margin: 0;
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 0;
+                background: var(--bg-surface);
+            }
+
+            .cv-container {
+                border: none;
+                border-radius: 0;
+                box-shadow: none;
+                padding: 24px 18px;
+            }
+
+            .cv-header {
+                flex-direction: column-reverse;
+                align-items: flex-start;
+                gap: 14px;
+            }
+
+            .skill-row {
+                grid-template-columns: 1fr;
+                gap: 2px;
+            }
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 13mm 15mm;
+            }
+
+            body {
+                margin: 0;
+                padding: 0;
+                background: #ffffff;
+                font-size: 10pt;
+                line-height: 1.45;
+            }
+
+            .cv-container {
+                max-width: 100%;
+                padding: 0;
+                border: none;
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .profile-photo {
+                display: none;
+            }
+
+            a {
+                color: var(--text-primary);
+                text-decoration: none;
+            }
+
+            section {
+                margin-top: 16px;
+            }
+
+            h2 {
+                margin-bottom: 8px;
+            }
+
+            .entry {
+                margin-bottom: 12px;
+            }
+
+            .projects-list {
+                gap: 10px;
+            }
         }
     </style>
 </head>
+<body>
+    <div class="cv-container">
+        <header class="cv-header">
+            <div class="header-main">
+                <h1>Motaleb Hossain</h1>
+                <p class="headline">Senior Software Engineer &middot; Laravel / PHP &middot; FinTech &amp; Payment Systems</p>
+                <ul class="contact-list">
+                    <li>Mirpur, Dhaka, Bangladesh</li>
+                    <li><a href="mailto:bdmotaleb33@gmail.com">bdmotaleb33@gmail.com</a></li>
+                    <li><a href="tel:+8801784554446">+880 1784554446</a></li>
+                    <li><a href="https://github.com/bdmotaleb" target="_blank" rel="noopener">github.com/bdmotaleb</a></li>
+                    <li><a href="https://www.linkedin.com/in/motaleb7g" target="_blank" rel="noopener">linkedin.com/in/motaleb7g</a></li>
+                </ul>
+            </div>
+            <img class="profile-photo" src="assets/motaleb.png" alt="Motaleb Hossain">
+        </header>
 
-<body cz-shortcut-listen="true">
-    <h1>Motaleb Hossain</h1>
-    <p style="text-align: center; font-size: 18px; margin-bottom: 10px;"><em>Senior Software Specialist &middot; Laravel / PHP &middot; Payment Gateway &amp; FinTech Engineering</em></p>
-    <hr>
+        <main>
+            <section id="summary">
+                <h2>Professional Summary</h2>
+                <p class="summary-text">
+                    Senior Software Engineer with 6+ years of experience architecting enterprise PHP and Laravel systems, high-reliability payment gateway infrastructure, and FinTech platforms. Proven track record integrating digital wallets, internet banking, tokenization, and refund workflows; automating multi-bank financial reconciliation; and delivering real-time settlement, BI reporting, and AI-powered SaaS products (SSLEcho) for local and international clients, including a UK-based payment facilitator.
+                </p>
+            </section>
 
-    <table>
-        <tbody>
-            <tr class="odd">
-                <td style="text-align: left;">
-                    <em>Address: Rupnagar R/A, Mirpur, Dhaka, Bangladesh - 1216</em> <br>
-                    <em> Email: <a href="mailto:bdmotaleb33@gmail.com"> bdmotaleb33@gmail.com</a> <br></em>
-                    <em> Phone: <a href="tel:+8801784554446">+880 1784554446</a> <br></em>
-                    <em> Github: <a href="https://github.com/bdmotaleb" target="_blank">github.com/bdmotaleb</a></em> <br>
-                    <em> Linkedin: <a href="https://www.linkedin.com/in/motaleb7g" target="_blank">linkedin.com/in/motaleb7g</a> <br>
-                    </em></td>
-                <td style="text-align: right;"><img style="height: 140px; width:135px;" src="assets/motaleb.png"></td>
-            </tr>
-        </tbody>
-    </table>
-    <hr>
-    <table>
-        <tbody>
-            <tr class="odd">
-                <td style="text-align: justify;width: 81%;">
-                    Senior Software Specialist with over six years of professional experience building enterprise web applications with PHP and the Laravel framework. My career has grown from full-stack application development into payment gateway engineering and financial technology: integrating digital wallets, internet banking and tokenization channels, building refund flows, and delivering reconciliation, settlement-monitoring and business intelligence platforms for local and international clients, including a UK-based payment facilitator. I have also built AI-driven automation for business review management and developed ERP, CRM and reporting systems.
-                    <br>
-                    I am a collaborative team player who thrives in both team settings and independent work. My ability to quickly learn and adapt to new ideas, coupled with clear and effective communication, enables me to contribute meaningfully to projects. I excel at partnering with cross-functional teams including business users, project managers, partnership and operations teams, support teams, and engineers to deliver elegant, user-focused solutions. I am seeking opportunities that offer greater challenges and allow me to leverage my expertise in payment integrations, automation, system optimization, and global FinTech development.
-                </td>
-            </tr>
-        </tbody>
-    </table>
-    <hr>
-    <h2 id="skills">Skills</h2>
-    <dl>
-        <dt>Programming Languages</dt>
-        <dd>
-            <ul>
-                <li><strong>PHP</strong>, <strong>JavaScript</strong></li>
-                <li><em>Python</em>, <em>Java</em></li>
-            </ul>
-        </dd>
-        <dt>Frameworks, Libraries</dt>
-        <dd>
-            <ul>
-                <li><strong>Laravel</strong></li>
-                <li><strong>Vue.js</strong>, <em>Quasar</em>, <em>HTMX</em></li>
+            <section id="skills">
+                <h2>Core Competencies &amp; Technical Stack</h2>
+                <div class="skills-list">
+                    <div class="skill-row">
+                        <span class="skill-label">Backend &amp; Languages</span>
+                        <span class="skill-items">PHP, Laravel, REST APIs, Composer Package Development, JavaScript, SQL, Python</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">FinTech &amp; Payments</span>
+                        <span class="skill-items">Payment Gateway Integration, Digital Wallets, Internet Banking, Tokenization, Refund Processing, Recurring Billing, Financial Reconciliation &amp; Settlement, Transaction Lifecycle Management</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Databases &amp; Data</span>
+                        <span class="skill-items">MySQL, PostgreSQL, BI Dashboards, Financial Reporting, Excel/PDF &amp; Email Ingestion Pipelines</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Frontend</span>
+                        <span class="skill-items">Vue.js, Quasar, HTMX, Tailwind CSS, Bootstrap, Vuetify, HTML5, CSS3</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Platforms &amp; AI Automation</span>
+                        <span class="skill-items">Multi-Role Enterprise Platforms, CRM, Role-Based Access Control (RBAC), AI Review Automation (Google Business Profile, Facebook), Shopify API</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">DevOps &amp; Tooling</span>
+                        <span class="skill-items">Git, GitHub, Bitbucket, GitHub Actions (CI/CD), DigitalOcean, Linux (Bash), JWT, Composer, NPM</span>
+                    </div>
+                </div>
+            </section>
 
-            </ul>
-        </dd>
-        <dt>Databases</dt>
-        <dd>
-            <ul>
-                <li>SQL(<strong>MySQL</strong>, <em>PostgreSQL</em>)<br>
-                </li>
+            <section id="experience">
+                <h2>Professional Experience</h2>
 
-            </ul>
-        </dd>
-        <dt>Frontend</dt>
-        <dd>
-            <ul>
-                <li><strong>HTML</strong>, <strong>CSS</strong>,</li>
-                <li><strong>Tailwind CSS</strong>, <strong>Bootstrap</strong>, <em>Vuetify</em></li>
-            </ul>
-        </dd>
-
-        <dt>Payments &amp; FinTech</dt>
-        <dd>
-            <ul>
-                <li><strong>Payment gateway integration</strong>, <strong>Digital wallets</strong>, <strong>Internet banking</strong>, <em>Tokenization</em></li>
-                <li><strong>Refund processing</strong>, <strong>Financial reconciliation &amp; settlement</strong>, <em>Transaction lifecycle management</em></li>
-            </ul>
-        </dd>
-        <dt>Enterprise Systems</dt>
-        <dd>
-            <ul>
-                <li><strong>ERP</strong>, <strong>CRM</strong>, <strong>BI dashboards</strong>, <em>Financial reporting</em></li>
-                <li><em>Merchant management platforms, monitoring and report panels, role-based access control</em></li>
-            </ul>
-        </dd>
-        <dt>Integration &amp; Automation</dt>
-        <dd>
-            <ul>
-                <li><strong>Third-party, bank and wallet API integration</strong>, <strong>REST APIs</strong></li>
-                <li><em>Email automation, Excel/PDF processing, transaction import pipelines</em></li>
-                <li><em>AI-driven review automation (Google Business, Facebook), Composer package development</em></li>
-            </ul>
-        </dd>
-
-        <dt>Version Control</dt>
-        <dd>
-            <ul>
-                <li><em>Git; used with GitHub, Bitbucket</em></li>
-            </ul>
-        </dd>
-
-        <dt>Cloud Technologies</dt>
-        <dd>
-            <ul>
-                <li><em>Digital Ocean</em></li>
-            </ul>
-        </dd>
-
-        <dt>CLI</dt>
-        <dd>
-            <ul>
-                <li><em>Fluent in Unix Terminal (bash)</em></li>
-            </ul>
-        </dd>
-
-        <dt>CI/CD</dt>
-        <dd>
-            <ul>
-                <li><em>Github Action</em></li>
-            </ul>
-        </dd>
-
-        <dt>Tools & Technologies</dt>
-        <dd>
-            <ul>
-                <li><strong>NPM</strong>, <strong>Composer</strong>, <strong>JWT</strong>, <em>Business Intelligence &amp; Data Visualization</em></li>
-            </ul>
-        </dd>
-        <dt>Code Editors &amp; IDE</dt>
-        <dd>
-            <ul>
-                <li><strong>PhpStorm</strong>, <em>VS Code</em>, <em>Netbeans</em></li>
-            </ul>
-        </dd>
-    </dl>
-    <br>
-    <h2 id="experience">Experience</h2>
-    <p><strong>Senior Software Specialist, <a href="https://sslwireless.com" target="_blank">SSL Wireless</a> [January 2025 - Present]:</strong></p>
-    <!-- <p><em>93 B, New Eskaton Road, Dhaka-1000, Bangladesh · On-site</em></p> -->
-    <ul>
-        <li>
-            <p>SSL Wireless is one of the most reputed software development, fintech, and ITeS companies in Bangladesh pioneering SMS Banking, mobile banking, value-added services, e-commerce, digital payments & many other software services which have benefited millions of people.</p>
-            <ul>
-                <li><strong>Payment gateway engineering (2026):</strong> Implemented and supported payment channel integrations for SSLCOMMERZ, including the Shamadhan, RupaliCash and Lenden digital wallets, CashBaba tokenization, and Shahjalal Islami Bank internet banking, along with Trust And Pay (TAP), JanataPay and MuktoPay. Built refund integrations for Shamadhan, RupaliCash, Lenden and Trust Bank.</li>
-                <li><strong>Payment operations support:</strong> Provided technical support to the payment gateway operations and partnership teams, investigating and troubleshooting payment transactions, assisting merchant integrations, and resolving reconciliation issues.</li>
-                <li><strong>Reconciliation automation:</strong> Designed and implemented an automated transaction reconciliation system for SSLCOMMERZ, streamlining processes and reducing operational errors significantly. The system automates email, Excel and PDF processing, transaction imports and reconciliation across 12 banks and payment channels.</li>
-                <li><strong>FinTech platform for Glorydale Merchant Services (UK):</strong> Played a key role in developing a critical financial reconciliation and settlement platform for a UK-based payment facilitator, establishing credibility in the global FinTech market. Delivered a revamped settlement and charge monitoring panel, merchant reporting and statements, a Companies House search API integration, and a platform version upgrade (2026).</li>
-                <li><strong>Business intelligence &amp; analytics:</strong> Developed business intelligence dashboards providing actionable insights and data visualization for strategic decision-making, including utility (BPDB and BREB) purchase and balance management, payment gateway report enhancements, month-over-month and year-over-year growth analytics, and a credit scoring MVP.</li>
-                <li><strong>AI-driven automation &amp; SaaS (2026):</strong> Developed the admin panel, merchant dashboard and review automation for SSLEcho, an AI-powered reputation management platform that automates Google and Facebook business reviews and customer engagement.</li>
-                <li><strong>Platforms &amp; enterprise applications:</strong> Developed the admin, merchant and partner panels of the DeshConnect platform; delivered operational reports for the OTL ERP; extended the BAT Peachtree finance system; revamped the SoftPOS admin panel; and built CRM and reporting panels.</li>
-                <li><strong>Internal tooling:</strong> Built Traclytics, an internal tracking and project management system, and its published Composer client package.</li>
-                <li>Integrated third-party APIs to enhance application capabilities and enable seamless system interactions.</li>
-                <li>Partnered with business users, project managers, partnership and operations teams, support teams, and engineers to deliver elegant, user-focused solutions.</li>
-                <li>Known for creating efficient, customized solutions tailored to business needs while optimizing workflows through automation.</li>
-            </ul>
-        </li>
-    </ul>
-    <p><strong>Software Specialist, <a href="https://sslwireless.com" target="_blank">SSL Wireless</a> [September 01, 2022 - December 2024]:</strong></p>
-    <!-- <p><em>93 B, New Eskaton Road, Dhaka-1000, Bangladesh · On-site</em></p> -->
-    <ul>
-        <li>
-            <p>As a software specialist (full stack), my key responsibilities included:</p>
-            <ul>
-                <li>Developed and maintained robust web applications using PHP and the Laravel framework, ensuring high performance and responsiveness.</li>
-                <li>Designed and developed business intelligence dashboards to provide actionable insights and data visualization for business decision-making.</li>
-                <li>Designed databases, implemented coding solutions, and performed comprehensive analysis and debugging.</li>
-                <li>Integrated third-party APIs to enhance application capabilities and enable seamless system integrations.</li>
-                <li>Maintained existing applications and performed bug fixing to ensure optimal performance and reliability.</li>
-                <li>Collaborated with cross-functional teams to gather requirements, design solutions, and deliver high-quality software products.</li>
-            </ul>
-        </li>
-    </ul>
-    <p><strong>Software Engineer, <a href="http://rappleslimited.com" target="_blank">Rapples Limited</a> [March 01, 2021 - July 7, 2022]:</strong></p>
-    <!-- <p><em>House-5, Road 10, Baridhara Diplomatic Zone 1212 Dhaka, Bangladesh · On-site</em></p> -->
-    <ul>
-        <li>
-            <p>Rapples Limited is a Japan-based IT firm that develops both client-based and in-house software products. As a software engineer (full stack), my responsibilities included:</p>
-            <ul>
-                <li>Developed back-end systems and REST APIs for web applications.</li>
-                <li>Designed frontend interfaces from scratch following design templates (Figma, Adobe XD).</li>
-                <li>Designed databases, implemented coding solutions, and performed analysis and debugging.</li>
-                <li>Integrated third-party APIs to extend application functionality.</li>
-                <li>Maintained existing applications and performed bug fixing to ensure system stability.</li>
-                <li>Implemented CI/CD pipelines and deployed applications on cloud infrastructure (Digital Ocean).</li>
-            </ul>
-        </li>
-    </ul>
-
-    <p><strong>Junior Software Engineer, <a href="https://juicycodes.com" target="_blank">Tontri Technologies</a> [Nov 15, 2019 - Sep 30, 2020]:</strong></p>
-    <!-- <p><em>House #137, Road #22, Dhaka 1206 Bangladesh · On-site</em></p> -->
-    <ul>
-        <li>
-            <p>TONTRI Technologies builds web-based applications, dynamic websites, and offers Windows and Linux system administration services. My responsibilities included:</p>
-            <ul>
-                <li>Developed back-end and front-end components for web applications.</li>
-                <li>Built complete web-based applications from concept to deployment.</li>
-                <li>Performed bug fixing and maintenance on existing applications.</li>
-            </ul>
-        </li>
-    </ul>
-
-    <h2 id="education">Education</h2>
-    <dl>
-        <dt>2019-2023</dt>
-        <dd>
-            <p><strong>Bachelor of Science, Computer Science and Engineering</strong>; Bangladesh University of Business and Technology (BUBT)</p>
-            <em>CGPA: -</em>
-            <p></p>
-        </dd>
-        <dt>2014-2018</dt>
-        <dd>
-            <p><strong>Diploma in Computer Science And Engineering</strong>; Jashore Polytechnic Institute, Jashore, Bangladesh.</p>
-            <p><em>GPA: 3.10/4.0</em></p>
-        </dd>
-        <dt>2013-2014</dt>
-        <dd>
-            <p><strong>Secondary School Certificate</strong>; Chak Chhatiani High School, Pabna, Bangladesh</p>
-            <p><em>GPA: 4.06/5.00</em></p>
-        </dd>
-    </dl>
-    <h2 id="projects">Projects</h2>
-    <dl>
-        <dt>Professional Projects</dt>
-        <dd>
-            <ul>
-                <li>
-                    <strong>Payment Gateway &amp; Digital Wallet Integrations (SSLCOMMERZ)</strong> [2026]<br/>
-                    <p>Implemented and supported payment, digital wallet, internet banking, tokenization and refund integrations, covering payment processing, refunds, and reconciliation support.</p>
-                    <ul>
-                        <li><strong>Wallets, tokenization and internet banking:</strong> Shamadhan, RupaliCash and Lenden wallets; CashBaba tokenization; Shahjalal Islami Bank internet banking.</li>
-                        <li><strong>Refund integrations:</strong> Shamadhan, RupaliCash, Lenden and Trust Bank.</li>
-                        <li><strong>Additional channels:</strong> Trust And Pay (TAP), JanataPay and MuktoPay.</li>
-                        <li><strong>Operational support:</strong> Supported gateway operations and the partnership team through transaction investigation, merchant integration assistance, and reconciliation issue resolution.</li>
+                <article class="entry">
+                    <div class="entry-header">
+                        <h3 class="entry-title">Senior Software Specialist &mdash; <span class="entry-org"><a href="https://sslwireless.com" target="_blank" rel="noopener">SSL Wireless</a></span></h3>
+                        <span class="entry-meta">Jan 2025 &ndash; Present</span>
+                    </div>
+                    <ul class="bullets">
+                        <li><strong>Payment Gateway &amp; Channel Integration (SSLCOMMERZ, 2026):</strong> Integrated digital wallets (Shamadhan, RupaliCash, Lenden), tokenization (CashBaba), internet banking (Shahjalal Islami Bank), and payment channels (TAP, JanataPay, MuktoPay), alongside automated refund flows for Shamadhan, RupaliCash, Lenden, and Trust Bank.</li>
+                        <li><strong>Automated Financial Reconciliation (2025):</strong> Architected an automated reconciliation engine across 12 banks and payment channels, automating email ingestion, Excel/PDF parsing, and transaction matching to streamline settlement operations and reduce manual errors.</li>
+                        <li><strong>UK FinTech Platform Delivery (Glorydale Merchant Services, 2025&ndash;2026):</strong> Revamped the real-time settlement and charge monitoring panel with merchant-wise charge statuses and file/funding data matching; integrated the Companies House Search API; and executed the 2026 platform version upgrade.</li>
+                        <li><strong>BI &amp; Financial Analytics (2025&ndash;2026):</strong> Built executive BI dashboards for utility (BPDB, BREB) and VR balance reconciliation with RBAC and automated alerts, optimized SSLCOMMERZ sector-wise &amp; cross-sale revenue reporting, added MoM/YoY client growth analytics, and delivered a credit scoring MVP.</li>
+                        <li><strong>AI-Powered SaaS &mdash; SSLEcho (2026):</strong> Built the Laravel backend, merchant dashboard, admin panel, and AI-driven review automation workflows for Google Business Profile and Facebook reviews with rating-aware auto-replies.</li>
+                        <li><strong>Enterprise Platforms &amp; Internal Tooling (2025&ndash;2026):</strong> Delivered multi-role admin, merchant, and partner panels for DeshConnect; revamped the SoftPOS admin panel, CRM reporting, and campaign analytics; and built Traclytics alongside its published Composer package (<code>sslcommerz/laravel</code>, <code>bdmotaleb/traclytics-client</code>).</li>
+                        <li><strong>Payment Operations Support:</strong> Partnered with gateway operations, partnership, and merchant integration teams to investigate transaction anomalies, resolve reconciliation discrepancies, and support live integrations.</li>
                     </ul>
-                    <p>[PHP, Laravel, Payment Gateway Integration, Digital Wallets, Internet Banking, Tokenization, Refund Processing]</p>
-                </li>
-                <li>
-                    <strong>Glorydale Merchant Services</strong> [April 2023 - Present]<br/>
-                    <p>A critical financial reconciliation and settlement platform for a UK-based payment facilitator, establishing credibility in the global FinTech market. The platform includes:</p>
-                    <ul>
-                        <li><strong>Financial Reconciliation &amp; Settlement Platform:</strong> Enables efficient transaction processing, reconciliation, and settlement operations. Extended with monthly charge deduction, merchant statements, merchant report generation in the CRM, DSR report optimization and analysis report modifications.</li>
-                        <li><strong>Real-Time Settlement Monitoring System:</strong> Provides instant tracking and monitoring of settlement processes, transactions, and financial operations. The system ensures timely detection of issues and enables proactive management of settlement workflows. Revamped the monitoring panel (2025) with charge calculation summaries, merchant-wise charge status, file and funding data matching, settlement summaries and per-merchant settlement details.</li>
-                        <li><strong>Integrations &amp; maintenance:</strong> Integrated the Companies House search API, delivered a platform version upgrade (2026), and provide ongoing application support.</li>
+                </article>
+
+                <article class="entry">
+                    <div class="entry-header">
+                        <h3 class="entry-title">Software Specialist &mdash; <span class="entry-org"><a href="https://sslwireless.com" target="_blank" rel="noopener">SSL Wireless</a></span></h3>
+                        <span class="entry-meta">Sep 2022 &ndash; Dec 2024</span>
+                    </div>
+                    <ul class="bullets">
+                        <li><strong>Glorydale Merchant Services (UK FinTech, Apr 2023 &ndash; Dec 2024):</strong> Co-developed the financial reconciliation and real-time settlement monitoring platform using PHP, Laravel, MySQL, and Vue.js, implementing monthly charge deductions, merchant statements, CRM report generation, and DSR analysis reporting.</li>
+                        <li><strong>SSLCOMMERZ Core Products:</strong> Engineered key payment gateway systems including an automated Refund Management System, a Recurring Payment System handling subscription billing cycles and failed-payment recovery, and a custom Shopify App for merchant checkout integration.</li>
+                        <li><strong>Enterprise Web &amp; BI Applications:</strong> Designed relational schemas, RESTful third-party API integrations, and business intelligence dashboards across cross-functional product and operations teams.</li>
                     </ul>
-                    <p>[PHP, MySQL, Laravel, Vue.js, API Integration, Real-Time Data Processing]</p>
-                </li>
-                <li>
-                    <strong>SSLCOMMERZ</strong><br/>
-                    <p>Contributed as part of the development team to multiple key systems for SSLCOMMERZ:</p>
-                    <ul>
-                        <li><strong>Refund System:</strong> Built a comprehensive refund management system that automates and streamlines the refund process, handling transaction refunds, validating refund requests, processing payments, and maintaining accurate records for financial reconciliation.</li>
-                        <li><strong>Recurring Payment System:</strong> Developed a robust recurring payment system that enables automated subscription-based transactions, managing recurring billing cycles, payment schedules, failed payment handling, and subscription lifecycle management for merchants and customers.</li>
-                        <li><strong>Shopify App:</strong> Developed a custom Shopify application that extends e-commerce functionality and integrates with the Shopify ecosystem, providing seamless integration and enhanced store capabilities for Shopify merchants.</li>
+                </article>
+
+                <article class="entry">
+                    <div class="entry-header">
+                        <h3 class="entry-title">Software Engineer &mdash; <span class="entry-org"><a href="http://rappleslimited.com" target="_blank" rel="noopener">Rapples Limited</a></span></h3>
+                        <span class="entry-meta">Mar 2021 &ndash; Jul 2022</span>
+                    </div>
+                    <ul class="bullets">
+                        <li>Built full-stack web applications, relational databases, and RESTful APIs using PHP, Laravel, MySQL, and Vue.js.</li>
+                        <li>Implemented responsive UIs from Figma and Adobe XD specifications and integrated third-party APIs.</li>
+                        <li>Configured CI/CD workflows and managed production deployments on DigitalOcean Linux infrastructure.</li>
                     </ul>
-                    <p>[PHP, MySQL, Laravel, Payment Gateway Integration, Shopify API, Financial Systems]</p>
-                </li>
-                <li>
-                    <strong>SSL Reconciliation System</strong> [2025]<br/>
-                    <p>Developed and maintained reconciliation processes involving email automation, Excel/PDF processing, transaction imports and transaction reconciliation. Integrated 12 banks and payment channels:</p>
-                    <ul>
-                        <li><strong>Banks:</strong> Arafah Islami Bank, BRAC Bank, City Bank, Dutch-Bangla Bank, Eastern Bank, Islami Bank Bangladesh, Mutual Trust Bank, Southeast Bank, United Commercial Bank.</li>
-                        <li><strong>Wallets and payment channels:</strong> Nagad, Pathao Pay, STPAY.</li>
+                </article>
+
+                <article class="entry">
+                    <div class="entry-header">
+                        <h3 class="entry-title">Junior Software Engineer &mdash; <span class="entry-org"><a href="https://juicycodes.com" target="_blank" rel="noopener">Tontri Technologies</a></span></h3>
+                        <span class="entry-meta">Nov 2019 &ndash; Sep 2020</span>
+                    </div>
+                    <ul class="bullets">
+                        <li>Developed end-to-end web applications from initial architecture through deployment, covering both backend logic and frontend interfaces.</li>
+                        <li>Maintained production client applications, resolving defects and improving reliability.</li>
                     </ul>
-                    <p>[PHP, Laravel, Financial Reconciliation, Email Automation, Excel/PDF Processing, Bank &amp; Wallet Integration]</p>
-                </li>
-                <li>
-                    <strong>BI Dashboard &amp; Analytics</strong> [2025 - 2026]<br/>
-                    <p>Developed comprehensive business intelligence dashboards providing actionable insights and data visualization for strategic business decision-making. The dashboard enables real-time monitoring, analytics, and reporting of key business metrics.</p>
-                    <ul>
-                        <li><strong>Utility balance management (2025):</strong> BPDB and BREB purchase entry, balance validation, report generation and automated email notifications, with role-based balance reconciliation for Super Admin, Finance and Business Operations users; purchase permission management; VR balance reconciliation with automated email notifications; top-up purchase entry; grand-total views for usage, purchases, transfers and cashbacks.</li>
-                        <li><strong>Revenue and payment gateway reporting:</strong> Integrated cross-sale data into SSLCOMMERZ revenue analysis; enhanced payment gateway reports with sector-wise filtering and downloads; optimized payment gateway report performance (2026).</li>
-                        <li><strong>Growth analytics (2026):</strong> Month-over-month trends for VR clients, SMS clients and payment gateway merchants; year-over-year trends for VR and SMS clients.</li>
-                        <li><strong>Additional features (2026):</strong> SMS balance validation and a credit scoring MVP.</li>
-                    </ul>
-                    <p>[PHP, MySQL, Laravel]</p>
-                </li>
-                <li>
-                    <strong>SSLEcho &ndash; AI-Driven Reputation Management Platform</strong> [2026]<br/>
-                    <p>An AI-powered SaaS platform that automates business review management and customer engagement across Google and Facebook. Built on a complete Laravel-based system for automatically fetching Google Business Profile reviews and sending intelligent auto-replies based on rating, streamlining reputation management by ensuring timely and appropriate responses to customer feedback.</p>
-                    <ul>
-                        <li><strong>Automation:</strong> Google Business and Facebook review automation with AI-driven response generation.</li>
-                        <li><strong>Interfaces:</strong> Admin panel for platform management and merchant dashboard for review management and monitoring.</li>
-                    </ul>
-                    <p>[PHP, MySQL, Laravel, Google Business API, Facebook Integration, AI Automation, API Integration]</p>
-                </li>
-                <li>
-                    <strong>DeshConnect</strong> [2025 - 2026] &ndash; <a href="https://deshconnect.com" target="_blank">deshconnect.com</a><br/>
-                    <p>Contributed to the development and ongoing enhancement of the DeshConnect platform, building its three role-based back-office interfaces: the admin panel, merchant panel and partner panel.</p>
-                    <p>[PHP, Laravel, Multi-role Platform, Merchant Management]</p>
-                </li>
-                <li>
-                    <strong>OTL ERP &ndash; Operational Reporting</strong> [2025]<br/>
-                    <p>Developed the OIL OTL operational reports: PI to delivery due status, PI to LC due, delivery man-wise gate pass, consumption, and actual LC/SC/CA due statements. Integrated Traclytics into the application.</p>
-                    <p>[PHP, Laravel, ERP, Financial Reporting]</p>
-                </li>
-                <li>
-                    <strong>BAT Peachtree</strong> [2025]<br/>
-                    <p>Extended the finance system by implementing Moneyball commission handling and adding expiry date management to long-term and short-term liabilities.</p>
-                    <p>[PHP, Laravel, Financial Systems]</p>
-                </li>
-                <li>
-                    <strong>Traclytics</strong> &ndash; Internal Tracking &amp; Project Management System<br/>
-                    <p>Built an internal tracking and project management system with user, project and feature management, role-based permissions and a reporting module. Authored and published <a href="https://packagist.org/packages/bdmotaleb/traclytics-client" target="_blank">traclytics-client</a>, a lightweight, MIT-licensed PHP client package with Laravel auto-discovery, installable via Composer and used to integrate other applications (including the OTL ERP).</p>
-                    <p>[PHP, Laravel, Composer Package, REST API, RBAC, Reporting]</p>
-                </li>
-                <li>
-                    <strong>Other Enterprise Applications</strong> [2025 - 2026]<br/>
-                    <p>Delivered a revamp of the SoftPOS admin panel, CRM development and enhancements, a report panel, and Campaign Performance Reporting and analysis.</p>
-                    <p>[PHP, Laravel, CRM, Reporting]</p>
-                </li>
-                <li>
-                    <strong>EBUGS.COM.BD</strong><br/>
-                    <p>Ebugs.com.bd is a fully-featured e-commerce platform offering online shopping services.</p>
-                    <p>[PHP, MySql, Laravel, Vue.js, Bootstrap]</p>
-                </li>
-                <li>
-                    <strong>KIGARUNIHOIKU (EXY)</strong><br/>
-                    <p>EXY is actively working to create an environment where women can play an active role, and the challenge is to pursue the workability of households with children.</p>
-                    <p>[PHP, MySql, Laravel, Vue Js, Vuex, Bootstrap, Linux(Digital Ocean)]</p>
-                </li>
-                <li><strong>Super Fit GYM</strong>
-                    <p>Biggest & largest Gym in Mirpur.</p>
-                    <p>[PHP, MySql, Laravel, Vue.js, Vuex, Bootstrap]</p>
-                    <p><a href="https://superfitgym.com.bd" target="_blank">https://superfitgym.com.bd</a></p>
-                </li>
-            </ul>
-        </dd>
-        <dt>Freelance Projects</dt>
-        <dd>
-            <ul>
-                <li><strong>Publishpen</strong>
-                    <p>Publishpen is a modern news portal providing real-time news updates and articles.</p>
-                    <p>[Vue.js, Tailwind CSS]</p>
-                    <p>
-                        <a href="https://www.publishpen.com" target="_blank">https://publishpen.com</a>
-                    </p>
-                </li>
-            </ul>
-        </dd>
-    </dl>
-    <h2 id="personal-information">Personal Information</h2>
-    <dl>
-        <dt>Father’s Name</dt>
-        <dd>Shohid Shake</dd>
-        <dt>Permanent Address</dt>
-        <dd>Village: Patkiabari, Post Office: Hemayetpur (6602), Thana: Pabna Sadar, District: Pabna, Country: Bangladesh</dd>
-        <dt>Date of Birth</dt>
-        <dd>February 22, 1999</dd>
-        <dt>Nationality</dt>
-        <dd>Bangladeshi (by birth)</dd>
-    </dl>
-    <h2 id="others">Others</h2>
-    <ul>
-        <li>
-            <p>Human Languages:</p>
-            <ul>
-                <li><strong>Bangla</strong> (Native or Bilingual Proficiency)</li>
-                <li><strong>English</strong> (Professional Working Proficiency)</li>
-            </ul>
-        </li>
-        <li>
-            <p>Organizations:</p>
-            <ul>
-                <li><strong>Trainer</strong> in Computer Science Education Week, Hour of Code</li>
-            </ul>
-        </li>
-    </ul>
-    <hr>
+                </article>
+            </section>
+
+            <section id="projects">
+                <h2>Selected FinTech, Enterprise &amp; SaaS Projects</h2>
+                <div class="projects-list">
+                    <article class="project-item">
+                        <div class="project-header">
+                            <h3 class="project-title">SSLCOMMERZ Payment Channels, Refunds &amp; Merchant Systems</h3>
+                            <span class="entry-meta">2022 &ndash; 2026</span>
+                        </div>
+                        <p class="project-desc">End-to-end payment gateway integrations covering Shamadhan, RupaliCash, Lenden, CashBaba tokenization, Shahjalal Islami Bank internet banking, TAP, JanataPay, and MuktoPay, plus automated refund pipelines (including Trust Bank), recurring subscription billing, and a custom Shopify merchant app.</p>
+                        <p class="project-stack"><strong>Stack:</strong> PHP, Laravel, MySQL, Payment Gateway APIs, Tokenization, Shopify API</p>
+                    </article>
+
+                    <article class="project-item">
+                        <div class="project-header">
+                            <h3 class="project-title">Glorydale Merchant Services &mdash; UK Reconciliation &amp; Settlement Platform</h3>
+                            <span class="entry-meta">Apr 2023 &ndash; Present</span>
+                        </div>
+                        <p class="project-desc">International FinTech platform for a UK-based payment facilitator providing automated transaction reconciliation, real-time settlement and charge monitoring, file-to-funding matching, monthly merchant statements, Companies House API integration, and a 2026 platform upgrade.</p>
+                        <p class="project-stack"><strong>Stack:</strong> PHP, Laravel, Vue.js, MySQL, REST APIs, Real-Time Settlement Monitoring</p>
+                    </article>
+
+                    <article class="project-item">
+                        <div class="project-header">
+                            <h3 class="project-title">SSL Automated Reconciliation Engine</h3>
+                            <span class="entry-meta">2025</span>
+                        </div>
+                        <p class="project-desc">Automated multi-channel reconciliation pipeline handling email ingestion, Excel/PDF statement parsing, and transaction matching across 12 banks and wallets: Arafah Islami Bank, BRAC Bank, City Bank, Dutch-Bangla Bank, Eastern Bank, Islami Bank Bangladesh, Mutual Trust Bank, Southeast Bank, United Commercial Bank, Nagad, Pathao Pay, and STPAY.</p>
+                        <p class="project-stack"><strong>Stack:</strong> PHP, Laravel, Financial Reconciliation, Email &amp; Excel/PDF Automation, Bank &amp; Wallet APIs</p>
+                    </article>
+
+                    <article class="project-item">
+                        <div class="project-header">
+                            <h3 class="project-title">SSLEcho &mdash; AI-Powered Reputation Management SaaS</h3>
+                            <span class="entry-meta">2026</span>
+                        </div>
+                        <p class="project-desc">AI-driven SaaS platform automating customer engagement across Google Business Profile and Facebook. Features automated review ingestion, rating-aware AI auto-replies, a merchant monitoring dashboard, and a centralized admin management panel.</p>
+                        <p class="project-stack"><strong>Stack:</strong> PHP, Laravel, MySQL, Google Business API, Facebook Integration, AI Automation</p>
+                    </article>
+
+                    <article class="project-item">
+                        <div class="project-header">
+                            <h3 class="project-title">Enterprise BI &amp; Financial Analytics Platform</h3>
+                            <span class="entry-meta">2025 &ndash; 2026</span>
+                        </div>
+                        <p class="project-desc">Comprehensive business intelligence suite featuring BPDB/BREB utility and VR balance reconciliation with RBAC and automated email alerts, cross-sale and sector-wise payment gateway revenue reporting, MoM/YoY client growth trends, SMS balance validation, and a credit scoring MVP.</p>
+                        <p class="project-stack"><strong>Stack:</strong> PHP, Laravel, MySQL, Business Intelligence, Data Visualization</p>
+                    </article>
+
+                    <article class="project-item">
+                        <div class="project-header">
+                            <h3 class="project-title">DeshConnect, SoftPOS &amp; Traclytics (Open-Source Tooling)</h3>
+                            <span class="entry-meta">2025 &ndash; 2026</span>
+                        </div>
+                        <p class="project-desc">Built the multi-role admin, merchant, and partner portals for <a href="https://deshconnect.com" target="_blank" rel="noopener">DeshConnect</a>; revamped SoftPOS admin and CRM campaign reporting; and created Traclytics (RBAC project tracking) along with its MIT-licensed Composer package <a href="https://packagist.org/packages/sslcommerz/laravel" target="_blank" rel="noopener">sslcommerz/laravel</a>, <a href="https://packagist.org/packages/bdmotaleb/traclytics-client" target="_blank" rel="noopener">bdmotaleb/traclytics-client</a> with Laravel auto-discovery.</p>
+                        <p class="project-stack"><strong>Stack:</strong> PHP, Laravel, REST APIs, Composer Package, RBAC</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="education">
+                <h2>Education</h2>
+                <article class="entry">
+                    <div class="entry-header">
+                        <h3 class="entry-title">Bachelor of Science in Computer Science and Engineering</h3>
+                        <span class="entry-meta">2019 &ndash; 2023</span>
+                    </div>
+                    <p class="edu-detail">Bangladesh University of Business and Technology (BUBT)</p>
+                </article>
+                <article class="entry">
+                    <div class="entry-header">
+                        <h3 class="entry-title">Diploma in Computer Science and Engineering</h3>
+                        <span class="entry-meta">2014 &ndash; 2018</span>
+                    </div>
+                    <p class="edu-detail">Jashore Polytechnic Institute, Jashore, Bangladesh</p>
+                </article>
+            </section>
+
+            <section id="languages">
+                <h2>Languages</h2>
+                <p class="languages-text"><strong>Bangla:</strong> Native &nbsp;&middot;&nbsp; <strong>English:</strong> Professional Working Proficiency</p>
+            </section>
+        </main>
+    </div>
 </body>
 </html>
