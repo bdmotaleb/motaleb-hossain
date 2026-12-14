@@ -94,6 +94,16 @@
             margin-bottom: 7px;
         }
 
+        /* Wider label column in Skills so single-line rows do not overlap */
+
+        h2#skills + dl dt {
+            width: 23%;
+        }
+
+        h2#skills + dl dd {
+            margin-left: 23%;
+        }
+
         /* Blockquotes */
 
         blockquote {
@@ -128,6 +138,7 @@
 
 <body cz-shortcut-listen="true">
     <h1>Motaleb Hossain</h1>
+    <p style="text-align: center; font-size: 18px; margin-bottom: 10px;"><em>Senior Software Specialist &middot; Laravel / PHP &middot; Payment Gateway &amp; FinTech Engineering</em></p>
     <hr>
 
     <table>
@@ -140,7 +151,7 @@
                     <em> Github: <a href="https://github.com/bdmotaleb" target="_blank">github.com/bdmotaleb</a></em> <br>
                     <em> Linkedin: <a href="https://www.linkedin.com/in/motaleb7g" target="_blank">linkedin.com/in/motaleb7g</a> <br>
                     </em></td>
-                <td style="text-align: right;"><img style="height: 140px; width:135px;" src="assets/motaleb.jpg"></td>
+                <td style="text-align: right;"><img style="height: 140px; width:135px;" src="assets/motaleb.png"></td>
             </tr>
         </tbody>
     </table>
@@ -149,9 +160,9 @@
         <tbody>
             <tr class="odd">
                 <td style="text-align: justify;width: 81%;">
-                    As a senior full-stack developer with over five years of professional experience, I bring an innovative approach to problem-solving and a passion for leveraging technical and analytical skills. I specialize in developing robust web applications using PHP and Laravel framework, with a proven track record of designing and implementing automated systems, financial reconciliation platforms, and business intelligence dashboards for both local and international clients.
+                    Senior Software Specialist with over six years of professional experience building enterprise web applications with PHP and the Laravel framework. My career has grown from full-stack application development into payment gateway engineering and financial technology: integrating digital wallets, internet banking and tokenization channels, building refund flows, and delivering reconciliation, settlement-monitoring and business intelligence platforms for local and international clients, including a UK-based payment facilitator. I have also built AI-driven automation for business review management and developed ERP, CRM and reporting systems.
                     <br>
-                    I am a collaborative team player who thrives in both team settings and independent work. My ability to quickly learn and adapt to new ideas, coupled with clear and effective communication, enables me to contribute meaningfully to projects. I excel at partnering with cross-functional teams including business users, project managers, support teams, and engineers to deliver elegant, user-focused solutions. I am seeking opportunities that offer greater challenges and allow me to leverage my expertise in automation, system optimization, and global FinTech development.
+                    I am a collaborative team player who thrives in both team settings and independent work. My ability to quickly learn and adapt to new ideas, coupled with clear and effective communication, enables me to contribute meaningfully to projects. I excel at partnering with cross-functional teams including business users, project managers, partnership and operations teams, support teams, and engineers to deliver elegant, user-focused solutions. I am seeking opportunities that offer greater challenges and allow me to leverage my expertise in payment integrations, automation, system optimization, and global FinTech development.
                 </td>
             </tr>
         </tbody>
@@ -190,6 +201,29 @@
             </ul>
         </dd>
 
+        <dt>Payments &amp; FinTech</dt>
+        <dd>
+            <ul>
+                <li><strong>Payment gateway integration</strong>, <strong>Digital wallets</strong>, <strong>Internet banking</strong>, <em>Tokenization</em></li>
+                <li><strong>Refund processing</strong>, <strong>Financial reconciliation &amp; settlement</strong>, <em>Transaction lifecycle management</em></li>
+            </ul>
+        </dd>
+        <dt>Enterprise Systems</dt>
+        <dd>
+            <ul>
+                <li><strong>ERP</strong>, <strong>CRM</strong>, <strong>BI dashboards</strong>, <em>Financial reporting</em></li>
+                <li><em>Merchant management platforms, monitoring and report panels, role-based access control</em></li>
+            </ul>
+        </dd>
+        <dt>Integration &amp; Automation</dt>
+        <dd>
+            <ul>
+                <li><strong>Third-party, bank and wallet API integration</strong>, <strong>REST APIs</strong></li>
+                <li><em>Email automation, Excel/PDF processing, transaction import pipelines</em></li>
+                <li><em>AI-driven review automation (Google Business, Facebook), Composer package development</em></li>
+            </ul>
+        </dd>
+
         <dt>Version Control</dt>
         <dd>
             <ul>
@@ -221,7 +255,7 @@
         <dt>Tools & Technologies</dt>
         <dd>
             <ul>
-                <li><strong>NPM</strong>, <strong>JWT</strong>, <em>Business Intelligence & Data Visualization</em></li>
+                <li><strong>NPM</strong>, <strong>Composer</strong>, <strong>JWT</strong>, <em>Business Intelligence &amp; Data Visualization</em></li>
             </ul>
         </dd>
         <dt>Code Editors &amp; IDE</dt>
@@ -239,11 +273,16 @@
         <li>
             <p>SSL Wireless is one of the most reputed software development, fintech, and ITeS companies in Bangladesh pioneering SMS Banking, mobile banking, value-added services, e-commerce, digital payments & many other software services which have benefited millions of people.</p>
             <ul>
-                <li>Designed and implemented an automated transaction reconciliation system for SSLCOMMERZ, streamlining processes and reducing operational errors significantly.</li>
-                <li>Played a key role in developing a critical financial reconciliation and settlement platform for Glorydale Merchant Services, a UK-based payment facilitator, establishing credibility in the global FinTech market.</li>
-                <li>Developed business intelligence dashboards to provide actionable insights and data visualization for strategic business decision-making.</li>
+                <li><strong>Payment gateway engineering (2026):</strong> Implemented and supported payment channel integrations for SSLCOMMERZ, including the Shamadhan, RupaliCash and Lenden digital wallets, CashBaba tokenization, and Shahjalal Islami Bank internet banking, along with Trust And Pay (TAP), JanataPay and MuktoPay. Built refund integrations for Shamadhan, RupaliCash, Lenden and Trust Bank.</li>
+                <li><strong>Payment operations support:</strong> Provided technical support to the payment gateway operations and partnership teams, investigating and troubleshooting payment transactions, assisting merchant integrations, and resolving reconciliation issues.</li>
+                <li><strong>Reconciliation automation:</strong> Designed and implemented an automated transaction reconciliation system for SSLCOMMERZ, streamlining processes and reducing operational errors significantly. The system automates email, Excel and PDF processing, transaction imports and reconciliation across 12 banks and payment channels.</li>
+                <li><strong>FinTech platform for Glorydale Merchant Services (UK):</strong> Played a key role in developing a critical financial reconciliation and settlement platform for a UK-based payment facilitator, establishing credibility in the global FinTech market. Delivered a revamped settlement and charge monitoring panel, merchant reporting and statements, a Companies House search API integration, and a platform version upgrade (2026).</li>
+                <li><strong>Business intelligence &amp; analytics:</strong> Developed business intelligence dashboards providing actionable insights and data visualization for strategic decision-making, including utility (BPDB and BREB) purchase and balance management, payment gateway report enhancements, month-over-month and year-over-year growth analytics, and a credit scoring MVP.</li>
+                <li><strong>AI-driven automation &amp; SaaS (2026):</strong> Developed the admin panel, merchant dashboard and review automation for SSLEcho, an AI-powered reputation management platform that automates Google and Facebook business reviews and customer engagement.</li>
+                <li><strong>Platforms &amp; enterprise applications:</strong> Developed the admin, merchant and partner panels of the DeshConnect platform; delivered operational reports for the OTL ERP; extended the BAT Peachtree finance system; revamped the SoftPOS admin panel; and built CRM and reporting panels.</li>
+                <li><strong>Internal tooling:</strong> Built Traclytics, an internal tracking and project management system, and its published Composer client package.</li>
                 <li>Integrated third-party APIs to enhance application capabilities and enable seamless system interactions.</li>
-                <li>Partnered with business users, project managers, support teams, and engineers to deliver elegant, user-focused solutions.</li>
+                <li>Partnered with business users, project managers, partnership and operations teams, support teams, and engineers to deliver elegant, user-focused solutions.</li>
                 <li>Known for creating efficient, customized solutions tailored to business needs while optimizing workflows through automation.</li>
             </ul>
         </li>
@@ -317,11 +356,23 @@
         <dd>
             <ul>
                 <li>
+                    <strong>Payment Gateway &amp; Digital Wallet Integrations (SSLCOMMERZ)</strong> [2026]<br/>
+                    <p>Implemented and supported payment, digital wallet, internet banking, tokenization and refund integrations, covering payment processing, refunds, and reconciliation support.</p>
+                    <ul>
+                        <li><strong>Wallets, tokenization and internet banking:</strong> Shamadhan, RupaliCash and Lenden wallets; CashBaba tokenization; Shahjalal Islami Bank internet banking.</li>
+                        <li><strong>Refund integrations:</strong> Shamadhan, RupaliCash, Lenden and Trust Bank.</li>
+                        <li><strong>Additional channels:</strong> Trust And Pay (TAP), JanataPay and MuktoPay.</li>
+                        <li><strong>Operational support:</strong> Supported gateway operations and the partnership team through transaction investigation, merchant integration assistance, and reconciliation issue resolution.</li>
+                    </ul>
+                    <p>[PHP, Laravel, Payment Gateway Integration, Digital Wallets, Internet Banking, Tokenization, Refund Processing]</p>
+                </li>
+                <li>
                     <strong>Glorydale Merchant Services</strong> [April 2023 - Present]<br/>
                     <p>A critical financial reconciliation and settlement platform for a UK-based payment facilitator, establishing credibility in the global FinTech market. The platform includes:</p>
                     <ul>
-                        <li><strong>Financial Reconciliation & Settlement Platform:</strong> Enables efficient transaction processing, reconciliation, and settlement operations.</li>
-                        <li><strong>Real-Time Settlement Monitoring System:</strong> Provides instant tracking and monitoring of settlement processes, transactions, and financial operations. The system ensures timely detection of issues and enables proactive management of settlement workflows.</li>
+                        <li><strong>Financial Reconciliation &amp; Settlement Platform:</strong> Enables efficient transaction processing, reconciliation, and settlement operations. Extended with monthly charge deduction, merchant statements, merchant report generation in the CRM, DSR report optimization and analysis report modifications.</li>
+                        <li><strong>Real-Time Settlement Monitoring System:</strong> Provides instant tracking and monitoring of settlement processes, transactions, and financial operations. The system ensures timely detection of issues and enables proactive management of settlement workflows. Revamped the monitoring panel (2025) with charge calculation summaries, merchant-wise charge status, file and funding data matching, settlement summaries and per-merchant settlement details.</li>
+                        <li><strong>Integrations &amp; maintenance:</strong> Integrated the Companies House search API, delivered a platform version upgrade (2026), and provide ongoing application support.</li>
                     </ul>
                     <p>[PHP, MySQL, Laravel, Vue.js, API Integration, Real-Time Data Processing]</p>
                 </li>
@@ -336,14 +387,58 @@
                     <p>[PHP, MySQL, Laravel, Payment Gateway Integration, Shopify API, Financial Systems]</p>
                 </li>
                 <li>
-                    <strong>BI Dashboard</strong><br/>
+                    <strong>SSL Reconciliation System</strong> [2025]<br/>
+                    <p>Developed and maintained reconciliation processes involving email automation, Excel/PDF processing, transaction imports and transaction reconciliation. Integrated 12 banks and payment channels:</p>
+                    <ul>
+                        <li><strong>Banks:</strong> Arafah Islami Bank, BRAC Bank, City Bank, Dutch-Bangla Bank, Eastern Bank, Islami Bank Bangladesh, Mutual Trust Bank, Southeast Bank, United Commercial Bank.</li>
+                        <li><strong>Wallets and payment channels:</strong> Nagad, Pathao Pay, STPAY.</li>
+                    </ul>
+                    <p>[PHP, Laravel, Financial Reconciliation, Email Automation, Excel/PDF Processing, Bank &amp; Wallet Integration]</p>
+                </li>
+                <li>
+                    <strong>BI Dashboard &amp; Analytics</strong> [2025 - 2026]<br/>
                     <p>Developed comprehensive business intelligence dashboards providing actionable insights and data visualization for strategic business decision-making. The dashboard enables real-time monitoring, analytics, and reporting of key business metrics.</p>
+                    <ul>
+                        <li><strong>Utility balance management (2025):</strong> BPDB and BREB purchase entry, balance validation, report generation and automated email notifications, with role-based balance reconciliation for Super Admin, Finance and Business Operations users; purchase permission management; VR balance reconciliation with automated email notifications; top-up purchase entry; grand-total views for usage, purchases, transfers and cashbacks.</li>
+                        <li><strong>Revenue and payment gateway reporting:</strong> Integrated cross-sale data into SSLCOMMERZ revenue analysis; enhanced payment gateway reports with sector-wise filtering and downloads; optimized payment gateway report performance (2026).</li>
+                        <li><strong>Growth analytics (2026):</strong> Month-over-month trends for VR clients, SMS clients and payment gateway merchants; year-over-year trends for VR and SMS clients.</li>
+                        <li><strong>Additional features (2026):</strong> SMS balance validation and a credit scoring MVP.</li>
+                    </ul>
                     <p>[PHP, MySQL, Laravel]</p>
                 </li>
                 <li>
-                    <strong>Google Business Review Automation</strong><br/>
-                    <p>A complete Laravel-based system for automatically fetching Google Business Profile reviews and sending intelligent auto-replies based on rating. The system streamlines reputation management by automating the review response process, ensuring timely and appropriate responses to customer feedback.</p>
-                    <p>[PHP, MySQL, Laravel, Google Business API, Automation, API Integration]</p>
+                    <strong>SSLEcho &ndash; AI-Driven Reputation Management Platform</strong> [2026]<br/>
+                    <p>An AI-powered SaaS platform that automates business review management and customer engagement across Google and Facebook. Built on a complete Laravel-based system for automatically fetching Google Business Profile reviews and sending intelligent auto-replies based on rating, streamlining reputation management by ensuring timely and appropriate responses to customer feedback.</p>
+                    <ul>
+                        <li><strong>Automation:</strong> Google Business and Facebook review automation with AI-driven response generation.</li>
+                        <li><strong>Interfaces:</strong> Admin panel for platform management and merchant dashboard for review management and monitoring.</li>
+                    </ul>
+                    <p>[PHP, MySQL, Laravel, Google Business API, Facebook Integration, AI Automation, API Integration]</p>
+                </li>
+                <li>
+                    <strong>DeshConnect</strong> [2025 - 2026] &ndash; <a href="https://deshconnect.com" target="_blank">deshconnect.com</a><br/>
+                    <p>Contributed to the development and ongoing enhancement of the DeshConnect platform, building its three role-based back-office interfaces: the admin panel, merchant panel and partner panel.</p>
+                    <p>[PHP, Laravel, Multi-role Platform, Merchant Management]</p>
+                </li>
+                <li>
+                    <strong>OTL ERP &ndash; Operational Reporting</strong> [2025]<br/>
+                    <p>Developed the OIL OTL operational reports: PI to delivery due status, PI to LC due, delivery man-wise gate pass, consumption, and actual LC/SC/CA due statements. Integrated Traclytics into the application.</p>
+                    <p>[PHP, Laravel, ERP, Financial Reporting]</p>
+                </li>
+                <li>
+                    <strong>BAT Peachtree</strong> [2025]<br/>
+                    <p>Extended the finance system by implementing Moneyball commission handling and adding expiry date management to long-term and short-term liabilities.</p>
+                    <p>[PHP, Laravel, Financial Systems]</p>
+                </li>
+                <li>
+                    <strong>Traclytics</strong> &ndash; Internal Tracking &amp; Project Management System<br/>
+                    <p>Built an internal tracking and project management system with user, project and feature management, role-based permissions and a reporting module. Authored and published <a href="https://packagist.org/packages/bdmotaleb/traclytics-client" target="_blank">traclytics-client</a>, a lightweight, MIT-licensed PHP client package with Laravel auto-discovery, installable via Composer and used to integrate other applications (including the OTL ERP).</p>
+                    <p>[PHP, Laravel, Composer Package, REST API, RBAC, Reporting]</p>
+                </li>
+                <li>
+                    <strong>Other Enterprise Applications</strong> [2025 - 2026]<br/>
+                    <p>Delivered a revamp of the SoftPOS admin panel, CRM development and enhancements, a report panel, and Campaign Performance Reporting and analysis.</p>
+                    <p>[PHP, Laravel, CRM, Reporting]</p>
                 </li>
                 <li>
                     <strong>EBUGS.COM.BD</strong><br/>
